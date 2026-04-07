@@ -1,0 +1,1880 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Solar Catalyst LMS: Complete Strategic Blueprint</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'serif'],
+                        'sans': ['Inter', 'sans-serif']
+                    },
+                    colors: {
+                        'sage': {
+                            50: '#f6f7f6',
+                            100: '#e3e7e3',
+                            200: '#c7d0c7',
+                            300: '#a3b2a3',
+                            400: '#7a927a',
+                            500: '#5c7a5c',
+                            600: '#486248',
+                            700: '#3c4f3c',
+                            800: '#314031',
+                            900: '#293429'
+                        },
+                        'charcoal': {
+                            50: '#f6f6f6',
+                            100: '#e7e7e7',
+                            200: '#d1d1d1',
+                            300: '#b0b0b0',
+                            400: '#888888',
+                            500: '#6d6d6d',
+                            600: '#5d5d5d',
+                            700: '#4f4f4f',
+                            800: '#454545',
+                            900: '#3d3d3d'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #f6f7f6 0%, #e3e7e3 100%);
+            overflow-x: hidden;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #5c7a5c 0%, #3c4f3c 50%, #293429 100%);
+        }
+        .text-shadow {
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+        .glass-effect {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .toc-fixed {
+            position: fixed;
+            top: 2rem;
+            left: 2rem;
+            width: 280px;
+            max-height: calc(100vh - 4rem);
+            overflow-y: auto;
+            z-index: 50;
+        }
+        .content-main {
+            margin-left: 320px;
+            max-width: calc(100vw - 360px);
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            grid-template-rows: auto auto;
+            gap: 1.5rem;
+            height: 60vh;
+        }
+        .bento-main {
+            grid-row: span 2;
+            position: relative;
+            overflow: hidden;
+        }
+        .bento-side-top {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .bento-side-bottom {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .mermaid-container {
+            display: flex;
+            justify-content: center;
+            min-height: 300px;
+            max-height: 800px;
+            background: #ffffff;
+            border: 2px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 30px;
+            margin: 30px 0;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mermaid-container .mermaid {
+            width: 100%;
+            max-width: 100%;
+            height: 100%;
+            cursor: grab;
+            transition: transform 0.3s ease;
+            transform-origin: center center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            touch-action: none;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+
+        .mermaid-container .mermaid svg {
+            max-width: 100%;
+            height: 100%;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .mermaid-container .mermaid:active {
+            cursor: grabbing;
+        }
+
+        .mermaid-container.zoomed .mermaid {
+            height: 100%;
+            width: 100%;
+            cursor: grab;
+        }
+
+        .mermaid-controls {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            display: flex;
+            gap: 10px;
+            z-index: 20;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 8px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .mermaid-control-btn {
+            background: #ffffff;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            padding: 10px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            color: #374151;
+            font-size: 14px;
+            min-width: 36px;
+            height: 36px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .mermaid-control-btn:hover {
+            background: #f8fafc;
+            border-color: #3b82f6;
+            color: #3b82f6;
+            transform: translateY(-1px);
+        }
+
+        .mermaid-control-btn:active {
+            transform: scale(0.95);
+        }
+        @media (max-width: 1280px) {
+            .toc-fixed {
+                position: relative;
+                width: 100%;
+                margin-bottom: 2rem;
+            }
+            .content-main {
+                margin-left: 0;
+                max-width: 100%;
+            }
+            .mermaid-control-btn:not(.reset-zoom) {
+                display: none;
+            }
+            .mermaid-controls {
+                top: auto;
+                bottom: 15px;
+                right: 15px;
+            }
+        }
+        @media (max-width: 768px) {
+            .toc-fixed {
+                display: none;
+            }
+            .mermaid-control-btn:not(.reset-zoom) {
+                display: none;
+            }
+            .mermaid-controls {
+                top: auto;
+                bottom: 15px;
+                right: 15px;
+            }
+        }
+        @media (max-width: 640px) {
+            .bento-grid {
+                grid-template-columns: 1fr;
+                grid-template-rows: auto auto auto;
+                height: auto;
+            }
+            .bento-main {
+                grid-row: span 1;
+            }
+            .hero-gradient .font-serif {
+                font-size: 2.25rem;
+                line-height: 2.5rem;
+            }
+        }
+        @media (max-width: 390px) {
+            .hero-gradient .font-serif {
+                font-size: 1.75rem;
+                line-height: 2rem;
+            }
+        }
+    </style>
+  <base target="_blank">
+</head>
+
+  <body class="bg-gradient-to-br from-sage-50 to-sage-100">
+    <!-- Fixed Table of Contents -->
+    <div class="toc-fixed glass-effect rounded-xl p-6 shadow-xl">
+      <h3 class="font-serif font-bold text-lg text-charcoal-800 mb-4">Contents</h3>
+      <nav class="space-y-2 text-sm">
+        <a href="#executive-summary" class="block py-1 text-charcoal-600 hover:text-sage-600 transition-colors">Executive Summary</a>
+        <a href="#market-opportunity" class="block py-1 text-charcoal-600 hover:text-sage-600 transition-colors">Market Opportunity</a>
+        <a href="#strategic-partnerships" class="block py-1 text-charcoal-600 hover:text-sage-600 transition-colors">Strategic Partnerships</a>
+        <a href="#course-portfolio" class="block py-1 text-charcoal-600 hover:text-sage-600 transition-colors">Course Portfolio</a>
+        <a href="#go-to-market" class="block py-1 text-charcoal-600 hover:text-sage-600 transition-colors">Go-to-Market Strategy</a>
+        <a href="#business-model" class="block py-1 text-charcoal-600 hover:text-sage-600 transition-colors">Business Model</a>
+        <a href="#critical-factors" class="block py-1 text-charcoal-600 hover:text-sage-600 transition-colors">Critical Success Factors</a>
+        <a href="#implementation" class="block py-1 text-charcoal-600 hover:text-sage-600 transition-colors">Implementation Roadmap</a>
+        <a href="#missing-pieces" class="block py-1 text-charcoal-600 hover:text-sage-600 transition-colors">Missing Pieces</a>
+      </nav>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content-main p-8">
+      <!-- Hero Section with Bento Grid -->
+      <section class="mb-16">
+        <div class="bento-grid mb-12">
+          <!-- Main Hero -->
+          <div class="bento-main hero-gradient rounded-2xl p-8 text-white flex flex-col justify-center relative overflow-hidden">
+            <div class="absolute inset-0 opacity-20">
+              <img src="https://kimi-web-img.moonshot.cn/img/images6.alphacoders.com/b94650ff120ca4155b711574cdd799fec8504487.jpg" alt="Black and white industrial landscape" class="w-full h-full object-cover" size="wallpaper" aspect="wide" style="photo" query="industrial landscape" referrerpolicy="no-referrer" data-modified="1" data-score="0.00"/>
+            </div>
+            <div class="relative z-10">
+              <h1 class="font-serif text-5xl font-bold mb-6 text-shadow italic leading-tight">
+                The Solar Catalyst
+              </h1>
+              <p class="text-xl mb-8 leading-relaxed opacity-90">
+                Germany&#39;s green energy transformation demands a new workforce.
+                We deliver accredited training with guaranteed placement—solving the critical skills gap at scale.
+              </p>
+              <div class="flex space-x-4">
+                <div class="bg-white/20 backdrop-blur px-4 py-2 rounded-lg">
+                  <span class="text-sm font-semibold">400K+ New Jobs by 2032</span>
+                </div>
+                <div class="bg-white/20 backdrop-blur px-4 py-2 rounded-lg">
+                  <span class="text-sm font-semibold">€4.5B Funding Available</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Side Elements -->
+          <div class="bento-side-top bg-white rounded-2xl p-6 shadow-lg">
+            <h3 class="font-serif text-xl font-bold text-charcoal-800 mb-3">Strategic Context</h3>
+            <p class="text-charcoal-600 text-sm leading-relaxed">
+              Germany&#39;s 80% renewable target by 2030 creates unprecedented demand for skilled workers,
+              while severe structural constraints leave 200,000+ STEM vacancies unfilled.
+            </p>
+          </div>
+
+          <div class="bento-side-bottom bg-charcoal-50 rounded-2xl p-6 shadow-lg">
+            <h3 class="font-serif text-xl font-bold text-charcoal-800 mb-3">Market Position</h3>
+            <p class="text-charcoal-600 text-sm leading-relaxed">
+              Solar Catalyst LMS integrates accredited training, employer credentialing, and direct job placement—
+              addressing a critical market failure in Germany&#39;s green energy labor market.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Executive Summary -->
+      <section id="executive-summary" class="mb-16">
+        <div class="bg-white rounded-2xl shadow-lg p-8">
+          <h2 class="font-serif text-3xl font-bold text-charcoal-800 mb-6">Executive Summary</h2>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
+            <div class="bg-sage-50 rounded-lg p-6">
+              <div class="text-3xl font-bold text-sage-600 mb-2">€500K</div>
+              <div class="text-sm text-charcoal-600">Year 1 Revenue Target</div>
+            </div>
+            <div class="bg-sage-50 rounded-lg p-6">
+              <div class="text-3xl font-bold text-sage-600 mb-2">1,000+</div>
+              <div class="text-sm text-charcoal-600">Learners Year 1</div>
+            </div>
+            <div class="bg-sage-50 rounded-lg p-6">
+              <div class="text-3xl font-bold text-sage-600 mb-2">50+</div>
+              <div class="text-sm text-charcoal-600">Employer Partners</div>
+            </div>
+          </div>
+
+          <div class="prose max-w-none text-charcoal-700">
+            <p class="text-lg leading-relaxed mb-4">
+              Solar Catalyst LMS is positioned to capitalize on Germany&#39;s Energiewende—one of history&#39;s most ambitious industrial transformations—
+              creating unprecedented demand for workforce development infrastructure.
+            </p>
+
+            <p class="leading-relaxed mb-4">
+              The federal government&#39;s legally binding targets require <strong>80% renewable electricity by 2030</strong>,
+              with specific capacity goals of 215 GW solar, 115 GW onshore wind, 30 GW offshore wind, and 10 GW electrolysis capacity for green hydrogen.
+              These enforceable targets create sustained, policy-guaranteed demand for skilled workers across the entire green energy value chain.
+            </p>
+
+            <p class="leading-relaxed">
+              However, <strong>84% of renewable energy companies anticipate staff shortages</strong> against a backdrop of
+              <strong>200,000+ unfilled STEM vacancies</strong>. This structural constraint creates exceptional market opportunity
+              for integrated training-to-employment solutions.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Market Opportunity -->
+      <section id="market-opportunity" class="mb-16">
+        <div class="bg-white rounded-2xl shadow-lg p-8">
+          <h2 class="font-serif text-3xl font-bold text-charcoal-800 mb-6">Market Opportunity</h2>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+            <div>
+              <h3 class="font-serif text-xl font-semibold text-charcoal-800 mb-4">Policy Drivers</h3>
+              <div class="space-y-4">
+                <div class="flex items-start space-x-3">
+                  <div class="w-2 h-2 bg-sage-500 rounded-full mt-2"></div>
+                  <div>
+                    <div class="font-semibold text-charcoal-800">80% Renewable Target</div>
+                    <div class="text-sm text-charcoal-600">Legally binding by 2030 under Renewable Energy Sources Act (EEG)</div>
+                  </div>
+                </div>
+                <div class="flex items-start space-x-3">
+                  <div class="w-2 h-2 bg-sage-500 rounded-full mt-2"></div>
+                  <div>
+                    <div class="font-semibold text-charcoal-800">National Hydrogen Strategy</div>
+                    <div class="text-sm text-charcoal-600">10 GW electrolysis capacity by 2030</div>
+                  </div>
+                </div>
+                <div class="flex items-start space-x-3">
+                  <div class="w-2 h-2 bg-sage-500 rounded-full mt-2"></div>
+                  <div>
+                    <div class="font-semibold text-charcoal-800">Hydrogen Network</div>
+                    <div class="text-sm text-charcoal-600">9,040 km pipeline infrastructure by 2032</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="font-serif text-xl font-semibold text-charcoal-800 mb-4">Workforce Impact</h3>
+              <div class="space-y-4">
+                <div class="bg-sage-50 rounded-lg p-4">
+                  <div class="text-2xl font-bold text-sage-600">400,000+</div>
+                  <div class="text-sm text-charcoal-600">New green energy jobs by 2032</div>
+                </div>
+                <div class="bg-sage-50 rounded-lg p-4">
+                  <div class="text-2xl font-bold text-sage-600">102,000</div>
+                  <div class="text-sm text-charcoal-600">Solar PV job postings (2024)</div>
+                </div>
+                <div class="bg-sage-50 rounded-lg p-4">
+                  <div class="text-2xl font-bold text-sage-600">53,000</div>
+                  <div class="text-sm text-charcoal-600">Wind energy positions advertised</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-charcoal-50 rounded-lg p-6">
+            <h4 class="font-serif text-lg font-semibold text-charcoal-800 mb-3">Skills Gap Analysis</h4>
+            <p class="text-charcoal-700 text-sm leading-relaxed mb-4">
+              The German green energy skills deficit manifests across multiple interconnected dimensions:
+              technical competencies in solar PV installation, wind turbine maintenance, and battery system integration;
+              cross-functional capabilities combining engineering with project finance and regulatory compliance;
+              and demographic challenges from retiring STEM professionals.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+              <div class="bg-white rounded p-3">
+                <div class="font-semibold text-charcoal-800 mb-1">Technical Skills</div>
+                <div class="text-charcoal-600">Solar PV installation, wind O&amp;M, energy storage systems</div>
+              </div>
+              <div class="bg-white rounded p-3">
+                <div class="font-semibold text-charcoal-800 mb-1">Cross-functional</div>
+                <div class="text-charcoal-600">Engineering + finance + regulatory compliance</div>
+              </div>
+              <div class="bg-white rounded p-3">
+                <div class="font-semibold text-charcoal-800 mb-1">Digital Competencies</div>
+                <div class="text-charcoal-600">IT/OT convergence, smart grid, cybersecurity</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Strategic Partnership Ecosystem -->
+      <section id="strategic-partnerships" class="mb-16">
+        <div class="bg-white rounded-2xl shadow-lg p-8">
+          <h2 class="font-serif text-3xl font-bold text-charcoal-800 mb-6">Strategic Partnership Ecosystem</h2>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+            <div class="bg-sage-50 rounded-lg p-6">
+              <h3 class="font-serif text-lg font-semibold text-charcoal-800 mb-4">Corporate Training Partners</h3>
+              <div class="space-y-3 text-sm">
+                <div class="border-l-2 border-sage-500 pl-3">
+                  <div class="font-semibold text-charcoal-800">SMA Solar Technology</div>
+                  <div class="text-charcoal-600">Restructuring context creates training outsourcing need</div>
+                </div>
+                <div class="border-l-2 border-sage-500 pl-3">
+                  <div class="font-semibold text-charcoal-800">BayWa r.e.</div>
+                  <div class="text-charcoal-600">Scalable workforce for project pipeline</div>
+                </div>
+                <div class="border-l-2 border-sage-500 pl-3">
+                  <div class="font-semibold text-charcoal-800">Deutsche Windtechnik</div>
+                  <div class="text-charcoal-600">Cross-manufacturer technician training</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-charcoal-50 rounded-lg p-6">
+              <h3 class="font-serif text-lg font-semibold text-charcoal-800 mb-4">Content &amp; Academic</h3>
+              <div class="space-y-3 text-sm">
+                <div class="border-l-2 border-charcoal-500 pl-3">
+                  <div class="font-semibold text-charcoal-800">RENAC</div>
+                  <div class="text-charcoal-600">Content licensing; co-development; strategic investment</div>
+                </div>
+                <div class="border-l-2 border-charcoal-500 pl-3">
+                  <div class="font-semibold text-charcoal-800">German Academy</div>
+                  <div class="text-charcoal-600">Hybrid delivery partnership; exclusive digital distribution</div>
+                </div>
+                <div class="border-l-2 border-charcoal-500 pl-3">
+                  <div class="font-semibold text-charcoal-800">Fraunhofer Academy</div>
+                  <div class="text-charcoal-600">Advanced course co-development; research collaboration</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white border border-sage-200 rounded-lg p-6">
+              <h3 class="font-serif text-lg font-semibold text-charcoal-800 mb-4">Government &amp; Institutional</h3>
+              <div class="space-y-3 text-sm">
+                <div class="border-l-2 border-sage-300 pl-3">
+                  <div class="font-semibold text-charcoal-800">Federal Employment Agency</div>
+                  <div class="text-charcoal-600">AZAV certification; Bildungsgutschein integration</div>
+                </div>
+                <div class="border-l-2 border-sage-300 pl-3">
+                  <div class="font-semibold text-charcoal-800">BMWK</div>
+                  <div class="text-charcoal-600">Innovation funding; Qualifizierungsgeld program</div>
+                </div>
+                <div class="border-l-2 border-sage-300 pl-3">
+                  <div class="font-semibold text-charcoal-800">IG BCE Union</div>
+                  <div class="text-charcoal-600">FairWandel training program co-branding</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-gradient-to-r from-sage-50 to-charcoal-50 rounded-lg p-6">
+            <h3 class="font-serif text-xl font-semibold text-charcoal-800 mb-4">Partnership Value Creation</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div>
+                <h4 class="font-semibold text-charcoal-800 mb-3">For Employers</h4>
+                <ul class="space-y-2 text-sm text-charcoal-700">
+                  <li class="flex items-start space-x-2">
+                    <i class="fas fa-check-circle text-sage-500 mt-0.5"></i>
+                    <span>Reduced recruitment costs and time-to-productivity</span>
+                  </li>
+                  <li class="flex items-start space-x-2">
+                    <i class="fas fa-check-circle text-sage-500 mt-0.5"></i>
+                    <span>Pre-certified candidates with verified skills</span>
+                  </li>
+                  <li class="flex items-start space-x-2">
+                    <i class="fas fa-check-circle text-sage-500 mt-0.5"></i>
+                    <span>Flexible workforce scaling with project demands</span>
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="font-semibold text-charcoal-800 mb-3">For Learners</h4>
+                <ul class="space-y-2 text-sm text-charcoal-700">
+                  <li class="flex items-start space-x-2">
+                    <i class="fas fa-check-circle text-sage-500 mt-0.5"></i>
+                    <span>Guaranteed employment outcomes</span>
+                  </li>
+                  <li class="flex items-start space-x-2">
+                    <i class="fas fa-check-circle text-sage-500 mt-0.5"></i>
+                    <span>Zero-cost training through government funding</span>
+                  </li>
+                  <li class="flex items-start space-x-2">
+                    <i class="fas fa-check-circle text-sage-500 mt-0.5"></i>
+                    <span>Industry-recognized credentials with career pathways</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Course Portfolio -->
+      <section id="course-portfolio" class="mb-16">
+        <div class="bg-white rounded-2xl shadow-lg p-8">
+          <h2 class="font-serif text-3xl font-bold text-charcoal-800 mb-6">Course Portfolio Architecture</h2>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+            <div>
+              <h3 class="font-serif text-xl font-semibold text-charcoal-800 mb-4">Technical Skills Tracks</h3>
+              <div class="space-y-4">
+                <div class="bg-sage-50 rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Solar Photovoltaic Systems</h4>
+                  <div class="text-sm text-charcoal-600 space-y-1">
+                    <div>• Foundation: PV System Fundamentals, Residential Installation</div>
+                    <div>• Advanced: BIPV, Agri-PV, Perovskite Technology</div>
+                    <div>• O&amp;M: Monitoring &amp; Diagnostics, Preventive Maintenance</div>
+                  </div>
+                </div>
+                <div class="bg-sage-50 rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Wind Energy Technology</h4>
+                  <div class="text-sm text-charcoal-600 space-y-1">
+                    <div>• Onshore Foundation: Turbine Maintenance, Drive Train Diagnostics</div>
+                    <div>• Offshore Specialization: Maritime Operations, Subsea Cables</div>
+                    <div>• Cross-cutting: SCADA &amp; Predictive Maintenance</div>
+                  </div>
+                </div>
+                <div class="bg-sage-50 rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Energy Storage &amp; Grid Integration</h4>
+                  <div class="text-sm text-charcoal-600 space-y-1">
+                    <div>• Lithium-Ion BESS Design &amp; Safety</div>
+                    <div>• Grid Automation and Control Systems</div>
+                    <div>• Hydrogen Integration and Power-to-X</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="font-serif text-xl font-semibold text-charcoal-800 mb-4">Cross-Cutting Skills</h3>
+              <div class="space-y-4">
+                <div class="bg-charcoal-50 rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Energy Management &amp; Efficiency</h4>
+                  <div class="text-sm text-charcoal-600 space-y-1">
+                    <div>• ISO 50001 Implementation</div>
+                    <div>• Industrial Energy Auditing</div>
+                    <div>• Building Energy Management Systems</div>
+                  </div>
+                </div>
+                <div class="bg-charcoal-50 rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Project Development</h4>
+                  <div class="text-sm text-charcoal-600 space-y-1">
+                    <div>• Site Identification and Resource Assessment</div>
+                    <div>• Permitting and Environmental Compliance</div>
+                    <div>• EPC Contract Management</div>
+                  </div>
+                </div>
+                <div class="bg-charcoal-50 rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Finance &amp; Economics</h4>
+                  <div class="text-sm text-charcoal-600 space-y-1">
+                    <div>• Project Finance and Structuring</div>
+                    <div>• Power Purchase Agreements (PPAs)</div>
+                    <div>• Green Bonds and ESG Investment</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-gradient-to-r from-sage-100 to-charcoal-100 rounded-lg p-6">
+            <h3 class="font-serif text-xl font-semibold text-charcoal-800 mb-4">Vocational &amp; Entry-Level Pathways</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div>
+                <h4 class="font-semibold text-charcoal-800 mb-3">German Dual System Integration</h4>
+                <div class="space-y-2 text-sm text-charcoal-700">
+                  <div>• Mechatronics for Renewable Energy</div>
+                  <div>• Electrical Engineering Energy Technology</div>
+                  <div>• Industrial Mechanics with Green Energy Focus</div>
+                </div>
+              </div>
+              <div>
+                <h4 class="font-semibold text-charcoal-800 mb-3">Career Transition Programs</h4>
+                <div class="space-y-2 text-sm text-charcoal-700">
+                  <div>• Coal sector workers (Just Transition Fund)</div>
+                  <div>• Automotive industry (Electrification transition)</div>
+                  <div>• Military veterans (Structured pathways)</div>
+                  <div>• Recent immigrants (Credential recognition)</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Go-to-Market Strategy -->
+      <section id="go-to-market" class="mb-16">
+        <div class="bg-white rounded-2xl shadow-lg p-8">
+          <h2 class="font-serif text-3xl font-bold text-charcoal-800 mb-6">Go-to-Market Strategy</h2>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+            <div class="bg-sage-50 rounded-lg p-6">
+              <h3 class="font-serif text-lg font-semibold text-charcoal-800 mb-4">Foundation Phase (0-6 months)</h3>
+              <div class="space-y-3 text-sm">
+                <div class="border-l-2 border-sage-500 pl-3">
+                  <div class="font-semibold text-charcoal-800">Anchor Contracts</div>
+                  <div class="text-charcoal-600">SMA Solar, BayWa r.e., Deutsche Windtechnik</div>
+                </div>
+                <div class="border-l-2 border-sage-500 pl-3">
+                  <div class="font-semibold text-charcoal-800">Initial Courses</div>
+                  <div class="text-charcoal-600">5-10 core curriculum launches</div>
+                </div>
+                <div class="border-l-2 border-sage-500 pl-3">
+                  <div class="font-semibold text-charcoal-800">AZAV Initiation</div>
+                  <div class="text-charcoal-600">Consultant engagement and gap analysis</div>
+                </div>
+              </div>
+              <div class="mt-4 text-xs text-charcoal-600">
+                Target: €50K revenue, 100 learners, 15 employer partners
+              </div>
+            </div>
+
+            <div class="bg-charcoal-50 rounded-lg p-6">
+              <h3 class="font-serif text-lg font-semibold text-charcoal-800 mb-4">Expansion Phase (6-18 months)</h3>
+              <div class="space-y-3 text-sm">
+                <div class="border-l-2 border-charcoal-500 pl-3">
+                  <div class="font-semibold text-charcoal-800">Portfolio Scaling</div>
+                  <div class="text-charcoal-600">25+ courses across all technology areas</div>
+                </div>
+                <div class="border-l-2 border-charcoal-500 pl-3">
+                  <div class="font-semibold text-charcoal-800">BA Integration</div>
+                  <div class="text-charcoal-600">Full AZAV certification and Job Center partnerships</div>
+                </div>
+                <div class="border-l-2 border-charcoal-500 pl-3">
+                  <div class="font-semibold text-charcoal-800">Job Platform Launch</div>
+                  <div class="text-charcoal-600">Matching algorithm and placement operations</div>
+                </div>
+              </div>
+              <div class="mt-4 text-xs text-charcoal-600">
+                Target: €500K revenue run rate, 1,000 learners, 50 employer partners
+              </div>
+            </div>
+
+            <div class="bg-white border border-sage-200 rounded-lg p-6">
+              <h3 class="font-serif text-lg font-semibold text-charcoal-800 mb-4">Market Leadership (18-36 months)</h3>
+              <div class="space-y-3 text-sm">
+                <div class="border-l-2 border-sage-300 pl-3">
+                  <div class="font-semibold text-charcoal-800">Vertical Coverage</div>
+                  <div class="text-charcoal-600">Comprehensive curriculum across all technologies</div>
+                </div>
+                <div class="border-l-2 border-sage-300 pl-3">
+                  <div class="font-semibold text-charcoal-800">DACH Expansion</div>
+                  <div class="text-charcoal-600">Austria and Switzerland market entry</div>
+                </div>
+                <div class="border-l-2 border-sage-300 pl-3">
+                  <div class="font-semibold text-charcoal-800">AI Differentiation</div>
+                  <div class="text-charcoal-600">Advanced personalization and matching algorithms</div>
+                </div>
+              </div>
+              <div class="mt-4 text-xs text-charcoal-600">
+                Target: €3M+ revenue, 5,000+ learners, 200+ employer partners
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-gradient-to-r from-sage-100 to-charcoal-100 rounded-lg p-6">
+            <h3 class="font-serif text-xl font-semibold text-charcoal-800 mb-4">Customer Acquisition Strategy</h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div>
+                <h4 class="font-semibold text-charcoal-800 mb-3">B2B Corporate Sales</h4>
+                <div class="space-y-3 text-sm">
+                  <div class="flex items-start space-x-2">
+                    <i class="fas fa-building text-sage-500 mt-0.5"></i>
+                    <div>
+                      <div class="font-semibold">Direct C-level Outreach</div>
+                      <div class="text-charcoal-600">Target HR Directors, Training Managers, Plant Managers</div>
+                    </div>
+                  </div>
+                  <div class="flex items-start space-x-2">
+                    <i class="fas fa-calendar text-sage-500 mt-0.5"></i>
+                    <div>
+                      <div class="font-semibold">Industry Events</div>
+                      <div class="text-charcoal-600">Intersolar Europe, WindEnergy Hamburg</div>
+                    </div>
+                  </div>
+                  <div class="flex items-start space-x-2">
+                    <i class="fas fa-handshake text-sage-500 mt-0.5"></i>
+                    <div>
+                      <div class="font-semibold">Union Partnerships</div>
+                      <div class="text-charcoal-600">IG BCE co-marketing and member access</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h4 class="font-semibold text-charcoal-800 mb-3">B2C Individual Learners</h4>
+                <div class="space-y-3 text-sm">
+                  <div class="flex items-start space-x-2">
+                    <i class="fas fa-university text-sage-500 mt-0.5"></i>
+                    <div>
+                      <div class="font-semibold">Job Center Integration</div>
+                      <div class="text-charcoal-600">Bildungsgutschein eligibility and processing</div>
+                    </div>
+                  </div>
+                  <div class="flex items-start space-x-2">
+                    <i class="fas fa-users text-sage-500 mt-0.5"></i>
+                    <div>
+                      <div class="font-semibold">Union Outreach</div>
+                      <div class="text-charcoal-600">Career changers from declining industries</div>
+                    </div>
+                  </div>
+                  <div class="flex items-start space-x-2">
+                    <i class="fas fa-graduation-cap text-sage-500 mt-0.5"></i>
+                    <div>
+                      <div class="font-semibold">University Partnerships</div>
+                      <div class="text-charcoal-600">Recent technical graduates and career counseling</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Business Model &amp; Revenue Architecture -->
+      <section id="business-model" class="mb-16">
+        <div class="bg-white rounded-2xl shadow-lg p-8">
+          <h2 class="font-serif text-3xl font-bold text-charcoal-800 mb-6">Business Model &amp; Revenue Architecture</h2>
+
+          <div class="grid grid-cols-1 lg:grid-cols-4 gap-6 mb-8">
+            <div class="bg-sage-50 rounded-lg p-6 text-center">
+              <div class="text-2xl font-bold text-sage-600 mb-2">€500K</div>
+              <div class="text-sm text-charcoal-600 mb-1">Year 1 Revenue</div>
+              <div class="text-xs text-charcoal-500">4 revenue streams</div>
+            </div>
+            <div class="bg-charcoal-50 rounded-lg p-6 text-center">
+              <div class="text-2xl font-bold text-charcoal-600 mb-2">€2.35M</div>
+              <div class="text-sm text-charcoal-600 mb-1">Year 2 Revenue</div>
+              <div class="text-xs text-charcoal-500">370% growth</div>
+            </div>
+            <div class="bg-white border border-sage-200 rounded-lg p-6 text-center">
+              <div class="text-2xl font-bold text-sage-600 mb-2">€6.2M</div>
+              <div class="text-sm text-charcoal-600 mb-1">Year 3 Revenue</div>
+              <div class="text-xs text-charcoal-500">164% growth</div>
+            </div>
+            <div class="bg-gradient-to-br from-sage-100 to-charcoal-100 rounded-lg p-6 text-center">
+              <div class="text-2xl font-bold text-charcoal-800 mb-2">35-50%</div>
+              <div class="text-sm text-charcoal-600 mb-1">Government Margin</div>
+              <div class="text-xs text-charcoal-500">Funding programs</div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+            <div>
+              <h3 class="font-serif text-xl font-semibold text-charcoal-800 mb-4">Revenue Stream Evolution</h3>
+              <div class="space-y-4">
+                <div class="bg-sage-50 rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Corporate Training (40% → 33%)</h4>
+                  <div class="text-sm text-charcoal-600 mb-2">Subscriptions and enterprise licenses</div>
+                  <div class="flex justify-between text-xs">
+                    <span>Y1: €200K</span>
+                    <span>Y2: €800K</span>
+                    <span>Y3: €2.0M</span>
+                  </div>
+                </div>
+                <div class="bg-charcoal-50 rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Government-Funded Individual (30% → 25%)</h4>
+                  <div class="text-sm text-charcoal-600 mb-2">Bildungsgutschein and WeGebAU programs</div>
+                  <div class="flex justify-between text-xs">
+                    <span>Y1: €150K</span>
+                    <span>Y2: €600K</span>
+                    <span>Y3: €1.5M</span>
+                  </div>
+                </div>
+                <div class="bg-sage-50 rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Talent Placement Fees (20% → 30%)</h4>
+                  <div class="text-sm text-charcoal-600 mb-2">18% of first-year salary on placement</div>
+                  <div class="flex justify-between text-xs">
+                    <span>Y1: €100K</span>
+                    <span>Y2: €600K</span>
+                    <span>Y3: €1.8M</span>
+                  </div>
+                </div>
+                <div class="bg-charcoal-50 rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Private-Pay Individual (10% → 12%)</h4>
+                  <div class="text-sm text-charcoal-600 mb-2">Professional and Career Accelerator tiers</div>
+                  <div class="flex justify-between text-xs">
+                    <span>Y1: €50K</span>
+                    <span>Y2: €300K</span>
+                    <span>Y3: €700K</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="font-serif text-xl font-semibold text-charcoal-800 mb-4">Pricing Architecture</h3>
+              <div class="space-y-4">
+                <div class="bg-white border border-sage-200 rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-3">Corporate Tiers</h4>
+                  <div class="space-y-2 text-sm">
+                    <div class="flex justify-between">
+                      <span class="text-charcoal-700">Essential (50 employees)</span>
+                      <span class="font-semibold text-sage-600">€5,000/year</span>
+                    </div>
+                    <div class="flex justify-between">
+                      <span class="text-charcoal-700">Professional (250 employees)</span>
+                      <span class="font-semibold text-sage-600">€25,000/year</span>
+                    </div>
+                    <div class="flex justify-between">
+                      <span class="text-charcoal-700">Enterprise (unlimited)</span>
+                      <span class="font-semibold text-sage-600">€100,000/year</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="bg-white border border-charcoal-200 rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-3">Individual Tiers</h4>
+                  <div class="space-y-2 text-sm">
+                    <div class="flex justify-between">
+                      <span class="text-charcoal-700">Explorer (3 courses)</span>
+                      <span class="font-semibold text-charcoal-600">Free</span>
+                    </div>
+                    <div class="flex justify-between">
+                      <span class="text-charcoal-700">Professional (full access)</span>
+                      <span class="font-semibold text-charcoal-600">€49/month</span>
+                    </div>
+                    <div class="flex justify-between">
+                      <span class="text-charcoal-700">Career Accelerator (mentorship)</span>
+                      <span class="font-semibold text-charcoal-600">€149/month</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="bg-gradient-to-r from-sage-50 to-charcoal-50 rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Government Funding Economics</h4>
+                  <div class="text-sm text-charcoal-600">
+                    <div class="mb-1">• Bildungsgutschein: €3,000 average course value</div>
+                    <div class="mb-1">• WeGebAU: 50-100% employer co-pay coverage</div>
+                    <div class="mb-1">• Aufstiegs-BAföG: €4,000 advanced qualification</div>
+                    <div class="font-semibold text-sage-600 mt-2">35-50% platform margins</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-gradient-to-r from-sage-100 to-charcoal-100 rounded-lg p-6">
+            <h3 class="font-serif text-xl font-semibold text-charcoal-800 mb-4">Government Funding Integration</h3>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4 text-sm">
+              <div class="bg-white rounded-lg p-4">
+                <div class="font-semibold text-charcoal-800 mb-2">Bildungsgutschein</div>
+                <div class="text-charcoal-600 mb-2">Unemployed workers</div>
+                <div class="text-sage-600 font-semibold">100% coverage</div>
+                <div class="text-xs text-charcoal-500 mt-1">AZAV required</div>
+              </div>
+              <div class="bg-white rounded-lg p-4">
+                <div class="font-semibold text-charcoal-800 mb-2">WeGebAU</div>
+                <div class="text-charcoal-600 mb-2">Employed, low qualification</div>
+                <div class="text-sage-600 font-semibold">50-100% coverage</div>
+                <div class="text-xs text-charcoal-500 mt-1">Employer co-pay</div>
+              </div>
+              <div class="bg-white rounded-lg p-4">
+                <div class="font-semibold text-charcoal-800 mb-2">Aufstiegs-BAföG</div>
+                <div class="text-charcoal-600 mb-2">Career advancement</div>
+                <div class="text-sage-600 font-semibold">Living + costs</div>
+                <div class="text-xs text-charcoal-500 mt-1">Advanced qualifications</div>
+              </div>
+              <div class="bg-white rounded-lg p-4">
+                <div class="font-semibold text-charcoal-800 mb-2">Qualifizierungsgeld</div>
+                <div class="text-charcoal-600 mb-2">At-risk SMEs</div>
+                <div class="text-sage-600 font-semibold">60% wage replacement</div>
+                <div class="text-xs text-charcoal-500 mt-1">Structural change sectors</div>
+              </div>
+            </div>
+            <div class="mt-4 text-xs text-charcoal-600">
+              <i class="fas fa-info-circle text-sage-500 mr-1"></i>
+              Critical dependency: AZAV certification required for Federal Employment Agency funding eligibility
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Critical Success Factors &amp; Risk Mitigation -->
+      <section id="critical-factors" class="mb-16">
+        <div class="bg-white rounded-2xl shadow-lg p-8">
+          <h2 class="font-serif text-3xl font-bold text-charcoal-800 mb-6">Critical Success Factors &amp; Risk Mitigation</h2>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+            <div>
+              <h3 class="font-serif text-xl font-semibold text-charcoal-800 mb-4">Success Factors</h3>
+              <div class="space-y-4">
+                <div class="bg-sage-50 rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">AZAV Certification Timeline</h4>
+                  <div class="text-sm text-charcoal-600 mb-2">12-month roadmap with €90K-€145K investment</div>
+                  <div class="flex items-center space-x-2">
+                    <div class="w-full bg-sage-200 rounded-full h-2">
+                      <div class="bg-sage-600 h-2 rounded-full" style="width: 25%"></div>
+                    </div>
+                    <span class="text-xs text-charcoal-600">Month 3</span>
+                  </div>
+                </div>
+                <div class="bg-charcoal-50 rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Anchor Employer Contracts</h4>
+                  <div class="text-sm text-charcoal-600 mb-2">SMA Solar, BayWa r.e., Deutsche Windtechnik</div>
+                  <div class="flex items-center space-x-2">
+                    <div class="w-full bg-charcoal-200 rounded-full h-2">
+                      <div class="bg-charcoal-600 h-2 rounded-full" style="width: 15%"></div>
+                    </div>
+                    <span class="text-xs text-charcoal-600">Initial outreach</span>
+                  </div>
+                </div>
+                <div class="bg-sage-50 rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Content Partnership Execution</h4>
+                  <div class="text-sm text-charcoal-600 mb-2">RENAC, German Academy, Fraunhofer Academy</div>
+                  <div class="flex items-center space-x-2">
+                    <div class="w-full bg-sage-200 rounded-full h-2">
+                      <div class="bg-sage-600 h-2 rounded-full" style="width: 20%"></div>
+                    </div>
+                    <span class="text-xs text-charcoal-600">Negotiation</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="font-serif text-xl font-semibold text-charcoal-800 mb-4">Key Risk Factors</h3>
+              <div class="space-y-4">
+                <div class="border-l-4 border-red-400 pl-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">AZAV Certification Delay</h4>
+                  <div class="text-sm text-charcoal-600 mb-2">Critical dependency blocking government funding access</div>
+                  <div class="text-xs text-charcoal-500">Mitigation: Experienced consultant, parallel private revenue development</div>
+                </div>
+                <div class="border-l-4 border-orange-400 pl-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Anchor Contract Closure Failure</h4>
+                  <div class="text-sm text-charcoal-600 mb-2">Revenue and credibility impact</div>
+                  <div class="text-xs text-charcoal-500">Mitigation: Diverse target pipeline, pilot program success demonstration</div>
+                </div>
+                <div class="border-l-4 border-yellow-400 pl-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Content Quality at Scale</h4>
+                  <div class="text-sm text-charcoal-600 mb-2">Maintaining consistency across instructor network</div>
+                  <div class="text-xs text-charcoal-500">Mitigation: Rigorous vetting, established academy partnerships</div>
+                </div>
+                <div class="border-l-4 border-blue-400 pl-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Government Policy Reduction</h4>
+                  <div class="text-sm text-charcoal-600 mb-2">Budget austerity or program consolidation</div>
+                  <div class="text-xs text-charcoal-500">Mitigation: 50% private revenue diversification target by Year 3</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-gradient-to-r from-sage-50 to-charcoal-50 rounded-lg p-6">
+            <h3 class="font-serif text-xl font-semibold text-charcoal-800 mb-4">Technology Investment Priorities</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div>
+                <h4 class="font-semibold text-charcoal-800 mb-3">Must-Have (P0)</h4>
+                <ul class="space-y-2 text-sm text-charcoal-700">
+                  <li class="flex items-start space-x-2">
+                    <i class="fas fa-check text-sage-500 mt-0.5"></i>
+                    <span>Mobile-responsive LMS with offline access</span>
+                  </li>
+                  <li class="flex items-start space-x-2">
+                    <i class="fas fa-check text-sage-500 mt-0.5"></i>
+                    <span>German eID integration</span>
+                  </li>
+                  <li class="flex items-start space-x-2">
+                    <i class="fas fa-check text-sage-500 mt-0.5"></i>
+                    <span>Multilingual support (DE/EN)</span>
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="font-semibold text-charcoal-800 mb-3">Differentiating (P1)</h4>
+                <ul class="space-y-2 text-sm text-charcoal-700">
+                  <li class="flex items-start space-x-2">
+                    <i class="fas fa-star text-charcoal-500 mt-0.5"></i>
+                    <span>AI-powered learning path recommendation</span>
+                  </li>
+                  <li class="flex items-start space-x-2">
+                    <i class="fas fa-star text-charcoal-500 mt-0.5"></i>
+                    <span>Skills gap visualization</span>
+                  </li>
+                  <li class="flex items-start space-x-2">
+                    <i class="fas fa-star text-charcoal-500 mt-0.5"></i>
+                    <span>Predictive job matching scores</span>
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="font-semibold text-charcoal-800 mb-3">Advanced (P2)</h4>
+                <ul class="space-y-2 text-sm text-charcoal-700">
+                  <li class="flex items-start space-x-2">
+                    <i class="fas fa-rocket text-charcoal-400 mt-0.5"></i>
+                    <span>VR/AR simulation for hazardous equipment</span>
+                  </li>
+                  <li class="flex items-start space-x-2">
+                    <i class="fas fa-rocket text-charcoal-400 mt-0.5"></i>
+                    <span>Digital twin integration</span>
+                  </li>
+                  <li class="flex items-start space-x-2">
+                    <i class="fas fa-rocket text-charcoal-400 mt-0.5"></i>
+                    <span>Blockchain credential verification</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Implementation Roadmap -->
+      <section id="implementation" class="mb-16">
+        <div class="bg-white rounded-2xl shadow-lg p-8">
+          <h2 class="font-serif text-3xl font-bold text-charcoal-800 mb-6">Implementation Roadmap &amp; Immediate Priorities</h2>
+
+          <div class="bg-gradient-to-r from-sage-100 to-charcoal-100 rounded-lg p-6 mb-8">
+            <h3 class="font-serif text-xl font-semibold text-charcoal-800 mb-4">Pre-Launch 12-Week Timeline</h3>
+            <div class="space-y-4">
+              <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                <div class="bg-white rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Weeks 1-2</h4>
+                  <div class="text-sm text-charcoal-600 space-y-1">
+                    <div>• GmbH formation</div>
+                    <div>• GDPR documentation</div>
+                    <div>• Advisory board outreach</div>
+                    <div>• RENAC initial contact</div>
+                    <div>• LMS vendor RFP</div>
+                  </div>
+                </div>
+                <div class="bg-white rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Weeks 3-4</h4>
+                  <div class="text-sm text-charcoal-600 space-y-1">
+                    <div>• Insurance finalization</div>
+                    <div>• Advisory board meeting</div>
+                    <div>• RENAC term sheet negotiation</div>
+                    <div>• First corporate outreach</div>
+                    <div>• Value proposition refinement</div>
+                  </div>
+                </div>
+                <div class="bg-white rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Weeks 5-8</h4>
+                  <div class="text-sm text-charcoal-600 space-y-1">
+                    <div>• Employment contracts</div>
+                    <div>• RENAC agreement execution</div>
+                    <div>• Platform customization start</div>
+                    <div>• Instructor recruitment</div>
+                    <div>• Course production start</div>
+                  </div>
+                </div>
+                <div class="bg-white rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Weeks 9-12</h4>
+                  <div class="text-sm text-charcoal-600 space-y-1">
+                    <div>• Financial system operational</div>
+                    <div>• LOI from anchor targets</div>
+                    <div>• First course beta</div>
+                    <div>• AZAV consultant engagement</div>
+                    <div>• Website and PR launch</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+            <div>
+              <h3 class="font-serif text-xl font-semibold text-charcoal-800 mb-4">CEO Priority Focus - Year 1</h3>
+              <div class="space-y-4">
+                <div class="bg-sage-50 rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Q1: Foundation &amp; Credibility</h4>
+                  <div class="text-sm text-charcoal-600 mb-2">First corporate contract, advisory board, partnership agreements</div>
+                  <div class="space-y-1 text-xs text-charcoal-500">
+                    <div>• Target: €50K revenue, 25 learners</div>
+                    <div>• Risk: Cash runway, consultant performance</div>
+                  </div>
+                </div>
+                <div class="bg-charcoal-50 rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Q2: Market Validation &amp; Scaling</h4>
+                  <div class="text-sm text-charcoal-600 mb-2">Pilot execution, AZAV advancement, course expansion</div>
+                  <div class="space-y-1 text-xs text-charcoal-500">
+                    <div>• Target: €150K revenue, 150 learners</div>
+                    <div>• Risk: Learner completion, employer satisfaction</div>
+                  </div>
+                </div>
+                <div class="bg-sage-50 rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Q3: Accreditation &amp; Integration</h4>
+                  <div class="text-sm text-charcoal-600 mb-2">AZAV submission, BA relationship development, technology scaling</div>
+                  <div class="space-y-1 text-xs text-charcoal-500">
+                    <div>• Target: €300K revenue, 400 learners</div>
+                    <div>• Risk: Certification timeline, system complexity</div>
+                  </div>
+                </div>
+                <div class="bg-charcoal-50 rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Q4: Market Position &amp; Investment</h4>
+                  <div class="text-sm text-charcoal-600 mb-2">AZAV achievement, full funding launch, Series A preparation</div>
+                  <div class="space-y-1 text-xs text-charcoal-500">
+                    <div>• Target: €500K revenue run rate, 1,000 learners</div>
+                    <div>• Risk: Funding market conditions, team retention</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="font-serif text-xl font-semibold text-charcoal-800 mb-4">Critical Team Building Roadmap</h3>
+              <div class="space-y-4">
+                <div class="bg-white border border-sage-200 rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Month 2-4: Head of Content / Academic Director</h4>
+                  <div class="text-sm text-charcoal-600 mb-2">10+ years renewable energy + education experience</div>
+                  <div class="text-xs text-charcoal-500">Curriculum strategy, instructor network, accreditation management</div>
+                </div>
+                <div class="bg-white border border-sage-200 rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Month 3-5: B2B Sales Lead</h4>
+                  <div class="text-sm text-charcoal-600 mb-2">5+ years B2B sales in energy/technology</div>
+                  <div class="text-xs text-charcoal-500">Corporate customer acquisition, partnership development</div>
+                </div>
+                <div class="bg-white border border-sage-200 rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Month 1-3: Government Funding Specialist</h4>
+                  <div class="text-sm text-charcoal-600 mb-2">Former BA or ministry experience preferred</div>
+                  <div class="text-xs text-charcoal-500">AZAV certification, BA relationship management</div>
+                </div>
+                <div class="bg-white border border-sage-200 rounded-lg p-4">
+                  <h4 class="font-semibold text-charcoal-800 mb-2">Month 6-9: Head of Talent Marketplace</h4>
+                  <div class="text-sm text-charcoal-600 mb-2">5+ years recruitment/staffing, technical sectors</div>
+                  <div class="text-xs text-charcoal-500">Employer network expansion, placement operations</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-gradient-to-r from-sage-50 to-charcoal-50 rounded-lg p-6">
+            <h3 class="font-serif text-xl font-semibold text-charcoal-800 mb-4">Guiding Principles for Execution</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div class="text-center">
+                <div class="w-12 h-12 bg-sage-600 rounded-full flex items-center justify-center mx-auto mb-3">
+                  <i class="fas fa-trophy text-white"></i>
+                </div>
+                <h4 class="font-semibold text-charcoal-800 mb-2">Credibility before Scale</h4>
+                <p class="text-sm text-charcoal-600">Anchor corporate contracts and established partnerships provide foundation for expansion</p>
+              </div>
+              <div class="text-center">
+                <div class="w-12 h-12 bg-charcoal-600 rounded-full flex items-center justify-center mx-auto mb-3">
+                  <i class="fas fa-shield-alt text-white"></i>
+                </div>
+                <h4 class="font-semibold text-charcoal-800 mb-2">Funding Integration Moat</h4>
+                <p class="text-sm text-charcoal-600">AZAV certification transforms unit economics and creates competitive protection</p>
+              </div>
+              <div class="text-center">
+                <div class="w-12 h-12 bg-sage-600 rounded-full flex items-center justify-center mx-auto mb-3">
+                  <i class="fas fa-target text-white"></i>
+                </div>
+                <h4 class="font-semibold text-charcoal-800 mb-2">Outcome Accountability</h4>
+                <p class="text-sm text-charcoal-600">Guaranteed placement success must be measured, tracked, and continuously improved</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 bg-charcoal-800 text-white rounded-lg p-6">
+            <h3 class="font-serif text-xl font-semibold mb-4">Path Forward: First-Time CEO Guidance</h3>
+            <p class="text-sm leading-relaxed text-charcoal-100">
+              The Solar Catalyst LMS commercialization opportunity is exceptionally attractive but execution-intensive.
+              The German green energy training market combines policy-guaranteed demand growth, structural supply constraints,
+              substantial government funding availability, and limited well-integrated competition.
+              Success requires disciplined phased execution with clear milestone-based resource allocation and rigorous risk management.
+            </p>
+            <div class="mt-4 text-xs text-charcoal-200">
+              The 12-month target of €500,000 revenue run rate with 1,000 learners and 50 employer partners is ambitious but achievable
+              with focused execution on the priorities outlined in this strategy. The 18-36 month path to market leadership
+              depends on consistent delivery against these foundational objectives.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Missing Pieces &amp; Critical Questions -->
+      <section id="missing-pieces" class="mb-16">
+        <div class="bg-white rounded-2xl shadow-lg p-8">
+          <h2 class="font-serif text-3xl font-bold text-charcoal-800 mb-6">Missing Pieces &amp; Critical Questions to Resolve</h2>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+            <div>
+              <h3 class="font-serif text-xl font-semibold text-charcoal-800 mb-4">Immediate Information Requirements</h3>
+              <div class="space-y-4">
+                <div class="bg-red-50 border border-red-200 rounded-lg p-4">
+                  <h4 class="font-semibold text-red-800 mb-2">Platform &amp; Business Status</h4>
+                  <ul class="space-y-2 text-sm text-red-700">
+                    <li>• What is the current LMS platform development stage?</li>
+                    <li>• What is the founding team&#39;s expertise background?</li>
+                    <li>• What is the current capital runway and funding strategy?</li>
+                  </ul>
+                </div>
+                <div class="bg-orange-50 border border-orange-200 rounded-lg p-4">
+                  <h4 class="font-semibold text-orange-800 mb-2">Competitive Positioning</h4>
+                  <ul class="space-y-2 text-sm text-orange-700">
+                    <li>• What specific RENAC technology gaps have been validated?</li>
+                    <li>• What is the target job placement rate and timeline guarantee?</li>
+                    <li>• What unique platform features are developed vs. planned?</li>
+                  </ul>
+                </div>
+                <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-4">
+                  <h4 class="font-semibold text-yellow-800 mb-2">Revenue &amp; Pricing</h4>
+                  <ul class="space-y-2 text-sm text-yellow-700">
+                    <li>• What is the intended B2B vs. B2C revenue split for Year 1?</li>
+                    <li>• Have corporate pricing tiers been tested with target employers?</li>
+                    <li>• What is the confirmed margin structure for funding programs?</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="font-serif text-xl font-semibold text-charcoal-800 mb-4">Strategic Decisions Required</h3>
+              <div class="space-y-4">
+                <div class="bg-blue-50 border border-blue-200 rounded-lg p-4">
+                  <h4 class="font-semibold text-blue-800 mb-2">Priority &amp; Focus</h4>
+                  <ul class="space-y-2 text-sm text-blue-700">
+                    <li>• Which B2C learner segment should be prioritized?</li>
+                    <li>• Which B2B segment offers fastest path to revenue?</li>
+                    <li>• What geographic concentration strategy should be employed?</li>
+                  </ul>
+                </div>
+                <div class="bg-green-50 border border-green-200 rounded-lg p-4">
+                  <h4 class="font-semibold text-green-800 mb-2">Partnership Structure</h4>
+                  <ul class="space-y-2 text-sm text-green-700">
+                    <li>• Build vs. buy content development strategy?</li>
+                    <li>• Geographic scope: Germany-only vs. DACH vs. EU-wide?</li>
+                    <li>• Partnership terms: Revenue share vs. fixed fee vs. equity?</li>
+                  </ul>
+                </div>
+                <div class="bg-purple-50 border border-purple-200 rounded-lg p-4">
+                  <h4 class="font-semibold text-purple-800 mb-2">Technology &amp; Operations</h4>
+                  <ul class="space-y-2 text-sm text-purple-700">
+                    <li>• Platform development: Custom build vs. vendor selection?</li>
+                    <li>• Team building: Executive search vs. industry recruitment?</li>
+                    <li>• External validation research requirements and timing?</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-gradient-to-r from-sage-100 to-charcoal-100 rounded-lg p-6">
+            <h3 class="font-serif text-xl font-semibold text-charcoal-800 mb-4">External Validation Priorities</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div>
+                <h4 class="font-semibold text-charcoal-800 mb-3">Willingness-to-Pay Study</h4>
+                <div class="text-sm text-charcoal-600 mb-2">Conjoint analysis with target learner segments</div>
+                <div class="text-xs text-charcoal-500">€15K-€25K investment, Month 2-3</div>
+              </div>
+              <div>
+                <h4 class="font-semibold text-charcoal-800 mb-3">Employer Adoption Assessment</h4>
+                <div class="text-sm text-charcoal-600 mb-2">Structured interviews with 20-25 HR/Training managers</div>
+                <div class="text-xs text-charcoal-500">€10K-€15K investment, Month 2-4</div>
+              </div>
+              <div>
+                <h4 class="font-semibold text-charcoal-800 mb-3">Optimal Course Format Research</h4>
+                <div class="text-sm text-charcoal-600 mb-2">Learner cohort testing and completion analysis</div>
+                <div class="text-xs text-charcoal-500">€20K-€30K investment, Month 3-6</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 bg-white border-2 border-sage-300 rounded-lg p-6">
+            <h3 class="font-serif text-xl font-semibold text-sage-800 mb-4">Next Steps for Accurate Deliverables</h3>
+            <p class="text-sm text-charcoal-700 mb-4">
+              To generate final Business Model Canvas and advertising pages with validated information,
+              please provide responses to the critical questions outlined above. This will enable:
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+              <div>
+                <h4 class="font-semibold text-charcoal-800 mb-2">For BMC Accuracy:</h4>
+                <ul class="space-y-1 text-charcoal-600">
+                  <li>• Company status and platform development stage</li>
+                  <li>• Team expertise and capital runway</li>
+                  <li>• Partnership negotiation status</li>
+                  <li>• Revenue model validation</li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="font-semibold text-charcoal-800 mb-2">For Advertising Pages:</h4>
+                <ul class="space-y-1 text-charcoal-600">
+                  <li>• Platform availability and features</li>
+                  <li>• Placement guarantee mechanics</li>
+                  <li>• Employer partnership logos and testimonials</li>
+                  <li>• Funding pathway operational status</li>
+                </ul>
+              </div>
+            </div>
+            <div class="mt-4 text-xs text-charcoal-500">
+              <i class="fas fa-clock text-sage-500 mr-1"></i>
+              Estimated 2-3 business days for deliverable generation after receiving complete information
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Business Model Canvas Visualization -->
+      <section class="mb-16">
+        <div class="bg-white rounded-2xl shadow-lg p-8">
+          <h2 class="font-serif text-3xl font-bold text-charcoal-800 mb-6">Business Model Canvas Overview</h2>
+
+          <div class="mermaid-container">
+            <div class="mermaid-controls">
+              <button class="mermaid-control-btn zoom-in" title="放大">
+                <i class="fas fa-search-plus"></i>
+              </button>
+              <button class="mermaid-control-btn zoom-out" title="缩小">
+                <i class="fas fa-search-minus"></i>
+              </button>
+              <button class="mermaid-control-btn reset-zoom" title="重置">
+                <i class="fas fa-expand-arrows-alt"></i>
+              </button>
+              <button class="mermaid-control-btn fullscreen" title="全屏查看">
+                <i class="fas fa-expand"></i>
+              </button>
+            </div>
+            <div class="mermaid" id="business-model-canvas">
+              <div class="mermaid-controls">
+                <button class="mermaid-control-btn zoom-in" title="放大">
+                  <i class="fas fa-search-plus"></i>
+                </button>
+                <button class="mermaid-control-btn zoom-out" title="缩小">
+                  <i class="fas fa-search-minus"></i>
+                </button>
+                <button class="mermaid-control-btn reset-zoom" title="重置">
+                  <i class="fas fa-expand-arrows-alt"></i>
+                </button>
+                <button class="mermaid-control-btn fullscreen" title="全屏查看">
+                  <i class="fas fa-expand"></i>
+                </button>
+              </div>
+              graph TB
+              A[&#34;Customer Segments&#34;] --&gt; B[&#34;Value Propositions&#34;]
+              B --&gt; C[&#34;Channels&#34;]
+              C --&gt; D[&#34;Customer Relationships&#34;]
+              D --&gt; E[&#34;Revenue Streams&#34;]
+              E --&gt; F[&#34;Key Resources&#34;]
+              F --&gt; G[&#34;Key Activities&#34;]
+              G --&gt; H[&#34;Key Partnerships&#34;]
+              H --&gt; I[&#34;Cost Structure&#34;]
+
+              A1[&#34;B2B: Solar PV Manufacturers&#34;] --&gt; A
+              A2[&#34;B2B: Wind Energy Companies&#34;] --&gt; A
+              A3[&#34;B2B: Energy Storage Firms&#34;] --&gt; A
+              A4[&#34;B2C: Career Changers&#34;] --&gt; A
+              A5[&#34;B2C: Recent Graduates&#34;] --&gt; A
+
+              B1[&#34;Pre-certified Talent Pipeline&#34;] --&gt; B
+              B2[&#34;AZAV Funding Access&#34;] --&gt; B
+              B3[&#34;Guaranteed Job Placement&#34;] --&gt; B
+              B4[&#34;Practical Skills Training&#34;] --&gt; B
+
+              C1[&#34;Direct C-level Outreach&#34;] --&gt; C
+              C2[&#34;Industry Events&#34;] --&gt; C
+              C3[&#34;Job Center Integration&#34;] --&gt; C
+              C4[&#34;Union Partnerships&#34;] --&gt; C
+
+              D1[&#34;Dedicated Account Management&#34;] --&gt; D
+              D2[&#34;1:1 Mentorship&#34;] --&gt; D
+              D3[&#34;Placement Guarantee&#34;] --&gt; D
+              D4[&#34;Community Forums&#34;] --&gt; D
+
+              E1[&#34;Corporate Subscriptions&#34;] --&gt; E
+              E2[&#34;Government-Funded Training&#34;] --&gt; E
+              E3[&#34;Talent Placement Fees&#34;] --&gt; E
+              E4[&#34;Private-Pay Courses&#34;] --&gt; E
+
+              F1[&#34;LMS Platform&#34;] --&gt; F
+              F2[&#34;Expert Instructor Network&#34;] --&gt; F
+              F3[&#34;AZAV Certification&#34;] --&gt; F
+              F4[&#34;Employer Partnerships&#34;] --&gt; F
+
+              G1[&#34;Course Development&#34;] --&gt; G
+              G2[&#34;B2B Sales&#34;] --&gt; G
+              G3[&#34;BA System Integration&#34;] --&gt; G
+              G4[&#34;Placement Operations&#34;] --&gt; G
+
+              H1[&#34;RENAC Content Partnership&#34;] --&gt; H
+              H2[&#34;German Academy Collaboration&#34;] --&gt; H
+              H3[&#34;IG BCE Union Alliance&#34;] --&gt; H
+              H4[&#34;Federal Employment Agency&#34;] --&gt; H
+
+              I1[&#34;Platform Development Costs&#34;] --&gt; I
+              I2[&#34;AZAV Certification Investment&#34;] --&gt; I
+              I3[&#34;Instructor Revenue Share&#34;] --&gt; I
+              I4[&#34;Sales &amp; Marketing Expenses&#34;] --&gt; I
+            </div>
+          </div>
+
+          <div class="grid grid-cols-3 grid-rows-3 gap-4 mt-8">
+            <!-- First Row -->
+            <div class="bg-sage-50 rounded-lg p-4">
+              <h3 class="font-serif font-bold text-sage-800 mb-2">Key Partners</h3>
+              <ul class="text-xs text-charcoal-700 space-y-1">
+                <li>• RENAC Content Partnership</li>
+                <li>• German Academy Collaboration</li>
+                <li>• IG BCE Union Alliance</li>
+                <li>• Federal Employment Agency</li>
+                <li>• Anchor Employers (SMA, BayWa)</li>
+              </ul>
+            </div>
+            <div class="bg-charcoal-50 rounded-lg p-4">
+              <h3 class="font-serif font-bold text-charcoal-800 mb-2">Key Activities</h3>
+              <ul class="text-xs text-charcoal-700 space-y-1">
+                <li>• Course Development &amp; Production</li>
+                <li>• B2B Corporate Sales</li>
+                <li>• BA System Integration</li>
+                <li>• Placement Operations</li>
+                <li>• Quality Management</li>
+              </ul>
+            </div>
+            <div class="bg-sage-50 rounded-lg p-4">
+              <h3 class="font-serif font-bold text-sage-800 mb-2">Value Propositions</h3>
+              <ul class="text-xs text-charcoal-700 space-y-1">
+                <li>• Pre-certified Talent Pipeline</li>
+                <li>• AZAV Funding Access</li>
+                <li>• Guaranteed Job Placement</li>
+                <li>• Practical Skills Training</li>
+                <li>• Employer-Specific Curriculum</li>
+              </ul>
+            </div>
+
+            <!-- Second Row -->
+            <div class="bg-charcoal-50 rounded-lg p-4">
+              <h3 class="font-serif font-bold text-charcoal-800 mb-2">Key Resources</h3>
+              <ul class="text-xs text-charcoal-700 space-y-1">
+                <li>• LMS Platform Technology</li>
+                <li>• Expert Instructor Network</li>
+                <li>• AZAV Certification</li>
+                <li>• Employer Partnership Network</li>
+                <li>• Government Relationships</li>
+              </ul>
+            </div>
+            <div class="bg-white border-2 border-sage-300 rounded-lg p-4">
+              <h3 class="font-serif font-bold text-sage-800 mb-2 text-center">Solar Catalyst LMS</h3>
+              <div class="text-center text-xs text-charcoal-600">
+                Integrated Workforce Development Platform
+              </div>
+            </div>
+            <div class="bg-charcoal-50 rounded-lg p-4">
+              <h3 class="font-serif font-bold text-charcoal-800 mb-2">Customer Relationships</h3>
+              <ul class="text-xs text-charcoal-700 space-y-1">
+                <li>• Dedicated Account Management</li>
+                <li>• 1:1 Mentorship Programs</li>
+                <li>• Placement Guarantee Commitment</li>
+                <li>• Community Forums &amp; Support</li>
+                <li>• Executive Sponsor Programs</li>
+              </ul>
+            </div>
+
+            <!-- Third Row -->
+            <div class="bg-sage-50 rounded-lg p-4">
+              <h3 class="font-serif font-bold text-sage-800 mb-2">Customer Segments</h3>
+              <ul class="text-xs text-charcoal-700 space-y-1">
+                <li>• B2B: Solar PV Manufacturers</li>
+                <li>• B2B: Wind Energy Companies</li>
+                <li>• B2B: Energy Storage Firms</li>
+                <li>• B2C: Career Changers</li>
+                <li>• B2C: Recent Graduates</li>
+              </ul>
+            </div>
+            <div class="bg-charcoal-50 rounded-lg p-4">
+              <h3 class="font-serif font-bold text-charcoal-800 mb-2">Channels</h3>
+              <ul class="text-xs text-charcoal-700 space-y-1">
+                <li>• Direct C-level Outreach</li>
+                <li>• Industry Events &amp; Conferences</li>
+                <li>• Job Center Integration</li>
+                <li>• Union Partnership Co-marketing</li>
+                <li>• Digital Marketing &amp; Social Media</li>
+              </ul>
+            </div>
+            <div class="bg-sage-50 rounded-lg p-4">
+              <h3 class="font-serif font-bold text-sage-800 mb-2">Cost Structure</h3>
+              <ul class="text-xs text-charcoal-700 space-y-1">
+                <li>• Platform Development (€90K-€145K)</li>
+                <li>• AZAV Certification Investment</li>
+                <li>• Instructor Revenue Share (15-25%)</li>
+                <li>• Sales &amp; Marketing Expenses</li>
+                <li>• Team Salaries &amp; Operations</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="mt-8 bg-white border border-sage-200 rounded-lg p-6">
+            <h3 class="font-serif text-lg font-semibold text-charcoal-800 mb-4">Revenue Streams Overview</h3>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+              <div class="text-center">
+                <div class="text-2xl font-bold text-sage-600 mb-1">€200K</div>
+                <div class="text-sm text-charcoal-700">Corporate Training</div>
+                <div class="text-xs text-charcoal-500">Year 1 (40%)</div>
+              </div>
+              <div class="text-center">
+                <div class="text-2xl font-bold text-charcoal-600 mb-1">€150K</div>
+                <div class="text-sm text-charcoal-700">Government-Funded</div>
+                <div class="text-xs text-charcoal-500">Year 1 (30%)</div>
+              </div>
+              <div class="text-center">
+                <div class="text-2xl font-bold text-sage-600 mb-1">€100K</div>
+                <div class="text-sm text-charcoal-700">Placement Fees</div>
+                <div class="text-xs text-charcoal-500">Year 1 (20%)</div>
+              </div>
+              <div class="text-center">
+                <div class="text-2xl font-bold text-charcoal-600 mb-1">€50K</div>
+                <div class="text-sm text-charcoal-700">Private-Pay</div>
+                <div class="text-xs text-charcoal-500">Year 1 (10%)</div>
+              </div>
+            </div>
+            <div class="mt-4 text-center text-sm text-charcoal-600">
+              Total Year 1 Target: <span class="font-bold text-sage-600">€500,000</span> |
+              Year 3 Projection: <span class="font-bold text-charcoal-600">€6.2M</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script>
+        // Initialize Mermaid
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: 'default',
+            themeVariables: {
+                primaryColor: '#5c7a5c',
+                primaryTextColor: '#ffffff',
+                primaryBorderColor: '#486248',
+                lineColor: '#6d6d6d',
+                secondaryColor: '#e3e7e3',
+                tertiaryColor: '#f6f7f6',
+                background: '#ffffff',
+                mainBkg: '#5c7a5c',
+                secondBkg: '#6d6d6d',
+                tertiaryBkg: '#a3b2a3',
+                // Enhanced contrast colors
+                nodeBorder: '#314031',
+                clusterBkg: '#f6f7f6',
+                defaultLinkColor: '#6d6d6d',
+                titleColor: '#293429',
+                edgeLabelBackground: '#ffffff',
+                nodeTextColor: '#ffffff',
+                // Additional contrast improvements
+                cScale0: '#5c7a5c',
+                cScale1: '#6d6d6d', 
+                cScale2: '#a3b2a3',
+                cScale3: '#c7d0c7',
+                cScale4: '#e3e7e3',
+                cScale5: '#f6f7f6',
+                // Text colors for different node types
+                cScaleLabel0: '#ffffff',
+                cScaleLabel1: '#ffffff',
+                cScaleLabel2: '#293429',
+                cScaleLabel3: '#293429',
+                cScaleLabel4: '#293429',
+                cScaleLabel5: '#293429'
+            },
+            flowchart: {
+                htmlLabels: true,
+                curve: 'basis',
+                padding: 20,
+                nodeSpacing: 50,
+                rankSpacing: 50,
+                diagramPadding: 20,
+                useMaxWidth: true,
+                useWidth: 1200
+            },
+            fontSize: 14,
+            fontFamily: 'Inter, sans-serif'
+        });
+
+        // Initialize Mermaid Controls for zoom and pan
+        function initializeMermaidControls() {
+            const containers = document.querySelectorAll('.mermaid-container');
+
+            containers.forEach(container => {
+            const mermaidElement = container.querySelector('.mermaid');
+            let scale = 1;
+            let isDragging = false;
+            let startX, startY, translateX = 0, translateY = 0;
+
+            // 触摸相关状态
+            let isTouch = false;
+            let touchStartTime = 0;
+            let initialDistance = 0;
+            let initialScale = 1;
+            let isPinching = false;
+
+            // Zoom controls
+            const zoomInBtn = container.querySelector('.zoom-in');
+            const zoomOutBtn = container.querySelector('.zoom-out');
+            const resetBtn = container.querySelector('.reset-zoom');
+            const fullscreenBtn = container.querySelector('.fullscreen');
+
+            function updateTransform() {
+                mermaidElement.style.transform = `translate(${translateX}px, ${translateY}px) scale(${scale})`;
+
+                if (scale > 1) {
+                container.classList.add('zoomed');
+                } else {
+                container.classList.remove('zoomed');
+                }
+
+                mermaidElement.style.cursor = isDragging ? 'grabbing' : 'grab';
+            }
+
+            if (zoomInBtn) {
+                zoomInBtn.addEventListener('click', () => {
+                scale = Math.min(scale * 1.25, 4);
+                updateTransform();
+                });
+            }
+
+            if (zoomOutBtn) {
+                zoomOutBtn.addEventListener('click', () => {
+                scale = Math.max(scale / 1.25, 0.3);
+                if (scale <= 1) {
+                    translateX = 0;
+                    translateY = 0;
+                }
+                updateTransform();
+                });
+            }
+
+            if (resetBtn) {
+                resetBtn.addEventListener('click', () => {
+                scale = 1;
+                translateX = 0;
+                translateY = 0;
+                updateTransform();
+                });
+            }
+
+            if (fullscreenBtn) {
+                fullscreenBtn.addEventListener('click', () => {
+                if (container.requestFullscreen) {
+                    container.requestFullscreen();
+                } else if (container.webkitRequestFullscreen) {
+                    container.webkitRequestFullscreen();
+                } else if (container.msRequestFullscreen) {
+                    container.msRequestFullscreen();
+                }
+                });
+            }
+
+            // Mouse Events
+            mermaidElement.addEventListener('mousedown', (e) => {
+                if (isTouch) return; // 如果是触摸设备，忽略鼠标事件
+
+                isDragging = true;
+                startX = e.clientX - translateX;
+                startY = e.clientY - translateY;
+                mermaidElement.style.cursor = 'grabbing';
+                updateTransform();
+                e.preventDefault();
+            });
+
+            document.addEventListener('mousemove', (e) => {
+                if (isDragging && !isTouch) {
+                translateX = e.clientX - startX;
+                translateY = e.clientY - startY;
+                updateTransform();
+                }
+            });
+
+            document.addEventListener('mouseup', () => {
+                if (isDragging && !isTouch) {
+                isDragging = false;
+                mermaidElement.style.cursor = 'grab';
+                updateTransform();
+                }
+            });
+
+            document.addEventListener('mouseleave', () => {
+                if (isDragging && !isTouch) {
+                isDragging = false;
+                mermaidElement.style.cursor = 'grab';
+                updateTransform();
+                }
+            });
+
+            // 获取两点之间的距离
+            function getTouchDistance(touch1, touch2) {
+                return Math.hypot(
+                touch2.clientX - touch1.clientX,
+                touch2.clientY - touch1.clientY
+                );
+            }
+
+            // Touch Events - 触摸事件处理
+            mermaidElement.addEventListener('touchstart', (e) => {
+                isTouch = true;
+                touchStartTime = Date.now();
+
+                if (e.touches.length === 1) {
+                // 单指拖动
+                isPinching = false;
+                isDragging = true;
+
+                const touch = e.touches[0];
+                startX = touch.clientX - translateX;
+                startY = touch.clientY - translateY;
+
+                } else if (e.touches.length === 2) {
+                // 双指缩放
+                isPinching = true;
+                isDragging = false;
+
+                const touch1 = e.touches[0];
+                const touch2 = e.touches[1];
+                initialDistance = getTouchDistance(touch1, touch2);
+                initialScale = scale;
+                }
+
+                e.preventDefault();
+            }, { passive: false });
+
+            mermaidElement.addEventListener('touchmove', (e) => {
+                if (e.touches.length === 1 && isDragging && !isPinching) {
+                // 单指拖动
+                const touch = e.touches[0];
+                translateX = touch.clientX - startX;
+                translateY = touch.clientY - startY;
+                updateTransform();
+
+                } else if (e.touches.length === 2 && isPinching) {
+                // 双指缩放
+                const touch1 = e.touches[0];
+                const touch2 = e.touches[1];
+                const currentDistance = getTouchDistance(touch1, touch2);
+
+                if (initialDistance > 0) {
+                    const newScale = Math.min(Math.max(
+                    initialScale * (currentDistance / initialDistance),
+                    0.3
+                    ), 4);
+                    scale = newScale;
+                    updateTransform();
+                }
+                }
+
+                e.preventDefault();
+            }, { passive: false });
+
+            mermaidElement.addEventListener('touchend', (e) => {
+                // 重置状态
+                if (e.touches.length === 0) {
+                isDragging = false;
+                isPinching = false;
+                initialDistance = 0;
+
+                // 延迟重置isTouch，避免鼠标事件立即触发
+                setTimeout(() => {
+                    isTouch = false;
+                }, 100);
+                } else if (e.touches.length === 1 && isPinching) {
+                // 从双指变为单指，切换为拖动模式
+                isPinching = false;
+                isDragging = true;
+
+                const touch = e.touches[0];
+                startX = touch.clientX - translateX;
+                startY = touch.clientY - translateY;
+                }
+
+                updateTransform();
+            });
+
+            mermaidElement.addEventListener('touchcancel', (e) => {
+                isDragging = false;
+                isPinching = false;
+                initialDistance = 0;
+
+                setTimeout(() => {
+                isTouch = false;
+                }, 100);
+
+                updateTransform();
+            });
+
+            // Enhanced wheel zoom with better center point handling
+            container.addEventListener('wheel', (e) => {
+                e.preventDefault();
+                const rect = container.getBoundingClientRect();
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+
+                const delta = e.deltaY > 0 ? 0.9 : 1.1;
+                const newScale = Math.min(Math.max(scale * delta, 0.3), 4);
+
+                // Adjust translation to zoom towards center
+                if (newScale !== scale) {
+                const scaleDiff = newScale / scale;
+                translateX = translateX * scaleDiff;
+                translateY = translateY * scaleDiff;
+                scale = newScale;
+
+                if (scale <= 1) {
+                    translateX = 0;
+                    translateY = 0;
+                }
+
+                updateTransform();
+                }
+            });
+
+            // Initialize display
+            updateTransform();
+            });
+        }
+
+        // Call the function after DOM is loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeMermaidControls();
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add active state to TOC links based on scroll position
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section[id]');
+            const tocLinks = document.querySelectorAll('.toc-fixed a[href^="#"]');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (window.pageYOffset >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            tocLinks.forEach(link => {
+                link.classList.remove('font-semibold', 'text-sage-600');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('font-semibold', 'text-sage-600');
+                }
+            });
+        });
+    </script>
+  
+
+</body></html>
